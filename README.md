@@ -1,7 +1,4 @@
-# CBCT Mandibular Canal Segmentation
-
-## Status
-
+# CBCT mandibular canal segmentation
 This project is currently in progress. I am setting up the dataset, checking the image and label structure, and preparing the first segmentation pipeline. Training results, evaluation metrics, and example outputs will be added once the data inspection and preprocessing steps are complete.
 
 ## About the project
