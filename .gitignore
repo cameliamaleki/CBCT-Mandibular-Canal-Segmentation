@@ -1,0 +1,30 @@
+# Python environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data
+data/raw/
+data/processed/
+data/yolo/
+
+# Medical image files
+*.mha
+*.nii
+*.nii.gz
+*.nrrd
+*.zip
+*.tar
+*.tar.gz
+
+# Results that can become large
+results/predictions/
+
+# System and editor files
+.DS_Store
+.vscode/

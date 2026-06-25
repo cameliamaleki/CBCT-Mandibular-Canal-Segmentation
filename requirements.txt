@@ -1,0 +1,8 @@
+numpy
+pandas
+matplotlib
+SimpleITK
+nibabel
+pyyaml
+tqdm
+scikit-image

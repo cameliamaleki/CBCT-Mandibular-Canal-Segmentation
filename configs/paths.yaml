@@ -1,0 +1,11 @@
+project_name: CBCT-Mandibular-Canal-Segmentation
+
+data:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  splits_dir: data/splits
+
+results:
+  figures_dir: results/figures
+  metrics_dir: results/metrics
+  predictions_dir: results/predictions
