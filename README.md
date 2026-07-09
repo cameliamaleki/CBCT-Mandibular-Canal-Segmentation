@@ -2,14 +2,11 @@
 This project is currently in progress. I am setting up the dataset, checking the image and label structure, and preparing the first segmentation pipeline. Training results, evaluation metrics, and example outputs will be added once the data inspection and preprocessing steps are complete.
 
 ## About the project
-
-This repository contains the code and notes for a research project on mandibular canal segmentation in dental CBCT images.
+This repository contains the code for a research project on mandibular canal segmentation in dental CBCT images.
 
 The mandibular canal is an important structure in the lower jaw because it contains the inferior alveolar nerve. In dental implant planning, its location needs to be identified carefully so that implants can be placed safely and without damaging nearby nerves.
 
 The goal of this project is to build a clear workflow for segmenting the mandibular canal from 3D CBCT scans. The work starts with dataset inspection and visualization, then moves toward preprocessing, model training, validation, and measurement analysis for implant planning.
-
-
 
 ## Dataset
 
@@ -89,3 +86,4 @@ The current requirements are only for dataset inspection and basic medical image
 ## Disclaimer
 
 This project is for research and educational purposes only. 
+This repository is part of my medical imaging portfolio.
